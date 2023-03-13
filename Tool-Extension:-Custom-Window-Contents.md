@@ -51,7 +51,7 @@ Next you'll need to implement the abstract methods of DraggableWidget:
 
 \_clone and end_life are called when the window is dragged and thus destroyed in the old tab and restored in the new position. \_clone it is responsible for restoring the current state of the widget, end_life on the other hand is responsible for destroying references and unsubscribing before the window is destroyed. In this example we want to use the \_clone method to return a new GraphWindow which already has the correct zoom factor and the correct canvas position. The end_life method makes sure that e.g. components like the canvas unsubscribe all of their subjects.
 
-For more information on (un)subscribing subjects, see [Observer Pattern](Tool%20Extension/Observer%20Pattern).
+For more information on (un)subscribing subjects, see [Observer Pattern](Tool%20Extension: Observer%20Pattern).
 
 To add the new content window to the application, you need to append it to a certain position in the LayoutWindow. This can be done by adding the following line to the add_default:window_contents method in GUI:
 
