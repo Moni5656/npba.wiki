@@ -1,0 +1,2 @@
+The error log window displays errors encountered during computations, configuring networks, if third-party tools are not installed, etc.
+If you experience unexpected behavior, take a look at the error log. It might help you find the issue.
