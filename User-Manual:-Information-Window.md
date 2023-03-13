@@ -1,0 +1,1 @@
+The information window provides the option to include information about the configured network. You can use it to cite the source or to write some notes.
